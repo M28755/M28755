@@ -38,7 +38,7 @@ Currently, I am focused on becoming a well-rounded Full-Stack JavaScript Develop
 
 
  <h3 align="center">Backend</h3>
-<p align = "center"> <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb, prisma , postgresql" alt="Backend Skills" /> </p>
+<p align = "center"> <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,prisma,postgresql" alt="Backend Skills" /> </p>
 
 
 <!-- <h3 align="center">Operating System</h3>
